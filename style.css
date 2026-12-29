@@ -1,0 +1,41 @@
+body { 
+    color: red;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+    grid-template-columns: repeat(3, 1fr);
+    display: grid;
+}
+
+.settext {
+    color: blue;
+    font-size: 20px;
+    text-align: left;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+
+text {
+    color: green;
+    font-size: 16px;
+    text-align: right;
+    text-decoration: overline;
+    text-transform: lowercase;
+}
+
+text.highlight {
+    color: orange;
+    font-size: 18px;
+    text-align: center;
+    text-decoration: line-through;
+    text-transform: none;
+}
+
+text "title" {
+    color: purple;
+    font-size: 22px;
+    text-align: justify;
+    text-decoration: blink;
+    text-transform: full-width;
+}
