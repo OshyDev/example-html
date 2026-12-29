@@ -1,11 +1,22 @@
-body { 
-    color: red;
+
+body {
+    color: rgb(255, 0, 128);
     font-family: Arial, sans-serif;
     text-align: center;
-    text-decoration: underline;
     text-transform: uppercase;
-    grid-template-columns: repeat(3, 1fr);
+}
+
+.container {
     display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.box {
+    background-color: lightgray;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 10px;
 }
 
 .settext {
@@ -16,7 +27,7 @@ body {
     text-transform: capitalize;
 }
 
-text {
+p {
     color: green;
     font-size: 16px;
     text-align: right;
@@ -24,7 +35,7 @@ text {
     text-transform: lowercase;
 }
 
-text.highlight {
+p.highlight {
     color: orange;
     font-size: 18px;
     text-align: center;
@@ -32,10 +43,9 @@ text.highlight {
     text-transform: none;
 }
 
-text "title" {
-    color: purple;
-    font-size: 22px;
-    text-align: justify;
-    text-decoration: blink;
-    text-transform: full-width;
+.load {
+    color: orange;
+    opacity: 1;
+    translate: 2px;
+    font: 1em sans-serif;
 }
