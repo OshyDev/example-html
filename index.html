@@ -1,88 +1,60 @@
+<!DOCKERTYPE>
 
-<!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>OshyEXAMPLE</title>
-
+    <title>Oshy</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <header>
+        <h1>Welcome to Oshy</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <h1>HTML and CSS Example</h1>
+    <main>
+        <section id="about">
+            <h2>About Oshy</h2>
+            <p>Oshy is a example html codees, to learn PHP, HTML, and CSS then also for backend development & .htaccess systems.</p>
+        </section>
 
-    <div class="container">
+        <section id="services">
+            <h2>Our Services</h2>
+            <ul>
+                <li>Consulting</li>
+                <li>Development</li>
+                <li>Support</li>
+            </ul>
+        </section>
 
-        <!-- BOX 1 -->
-        <div class="box">
-            <h2>Box 1</h2>
-            <p class="settext">
-                This is the first box.
-            </p>
-            <a href="https://mtcore.dk">
-                Visit MTCore
-            </a>
-        </div>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form action="#" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
 
-        <!-- BOX 2 -->
-        <div class="box">
-            <h2>Box 2</h2>
-            <p class="highlight">
-                This is the second box.
-            </p>
-        </div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
 
-        <!-- BOX 3 -->
-        <div class="box">
-            <h2>Box 3</h2>
-            <p class="load">
-                This is the third box.
-            </p>
-        </div>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
 
-    </div>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
 
-    <!-- BASIC DEVELOPER TOOLS RESTRICTIONS -->
-    <script>
+    <footer>
+        <p>&copy; 2026 Oshy. All rights reserved.</p>
+    </footer>
 
-        // Block right-click
-        document.addEventListener("contextmenu", function(event) {
-            event.preventDefault();
-        });
+    <script src="script.js"></script>
 
-        // Block selected keyboard shortcuts
-        document.addEventListener("keydown", function(event) {
-
-            // Block F12
-            if (event.key === "F12") {
-                event.preventDefault();
-            }
-
-            // Block Ctrl + Shift + I
-            if (event.ctrlKey && event.shiftKey &&
-                event.key.toUpperCase() === "I") {
-                event.preventDefault();
-            }
-
-            // Block Ctrl + Shift + J
-            if (event.ctrlKey && event.shiftKey &&
-                event.key.toUpperCase() === "J") {
-                event.preventDefault();
-            }
-
-            // Block Ctrl + U
-            if (event.ctrlKey &&
-                event.key.toUpperCase() === "U") {
-                event.preventDefault();
-            }
-
-        });
-
-    </script>
-
-</body>
-</html>
