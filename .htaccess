@@ -1,0 +1,13 @@
+# Disable directory listing
+Options -Indexes
+
+# Serve existing files and directories directly; route all other requests to index.php
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]
+
+# Deny access to this file
+<Files ".htaccess">
+  Require all denied
+</Files>
