@@ -1,51 +1,45 @@
+head {
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    color: #333333;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    prefix: -moz-element();
+    overflow: hidden;
+    justify-content: center;
+}
+
+footer {
+    background-color: #f1f1f1;
+    padding: 10px;
+    text-align: center;
+    color: #666666;
+    font-size: 14px;
+    prefix: -moz-element();
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
 body {
-    color: rgb(255, 0, 128);
+    margin: 0;
+    padding: 0;
+    background-color: #e9ecef;
     font-family: Arial, sans-serif;
-    text-align: center;
-    text-transform: uppercase;
-}
-
-.container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.box {
-    background-color: lightgray;
-    padding: 20px;
-    border: 2px solid black;
-    border-radius: 10px;
-}
-
-.settext {
-    color: blue;
-    font-size: 20px;
-    text-align: left;
-    text-decoration: none;
-    text-transform: capitalize;
-}
-
-p {
-    color: green;
+    display: flex;
+    flex-direction: column;
     font-size: 16px;
-    text-align: right;
-    text-decoration: overline;
-    text-transform: lowercase;
-}
-
-p.highlight {
-    color: orange;
-    font-size: 18px;
-    text-align: center;
-    text-decoration: line-through;
-    text-transform: none;
-}
-
-.load {
-    color: orange;
-    opacity: 1;
-    translate: 2px;
-    font: 1em sans-serif;
+    font-weight: 400;
+    position: relative;
 }
